@@ -97,13 +97,6 @@ http://127.0.0.1:5000
 ```
 
 ---
-## 📸 Screenshots
-
-### Home Page
-
-![Home](images/screenshot.png)
-
-
 
 ## 🌟 Future Improvements
 
